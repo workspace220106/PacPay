@@ -35,6 +35,9 @@ Thumbs.db
 *.pem
 *.key
 
+# Agent planner
+agentplanner/
+
 # IDE settings
 .vscode/
 .idea/
